@@ -137,5 +137,3 @@ class FaceIDSign:
         self.top_window.destroy()
         if self.on_person_recognized and name is not None:
             self.on_person_recognized(name)
-        
-res = FaceIDSign()

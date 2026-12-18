@@ -1,7 +1,9 @@
+from pathlib import Path
 from peewee import *
 from datetime import datetime
 
-route_database = 'C:\ProyectoDanny\Security\data\db.db'
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+route_database = BASE_DIR / 'data' / 'database.db'
 db = SqliteDatabase(route_database)
 
 class Users(Model):
@@ -27,7 +29,7 @@ try:
         db.create_tables(models)
         print("La tabla user fue creada correctamente")
 except OperationalError as e:
-    print(f"Error al conectar a la base de datos: {e}")
+    print(f"Error al conectar a la base de datos users: {e}")
     
     
 # Lista de usuarios a crear

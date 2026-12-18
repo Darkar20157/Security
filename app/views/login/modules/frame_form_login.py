@@ -7,6 +7,7 @@ from app.views.form_master import MasterPanel
 
 
 def construct_frame_form(window):
+    print("Entra a construir el frame del formulario")
     #Frame derecho para representar el formulario
     widget_form = tk.Frame(window, relief=tk.SOLID, bg='#fcfcfc')
     widget_form.pack(side='right', expand=tk.YES, fill=tk.BOTH, padx=20)

@@ -1,5 +1,5 @@
 import tkinter as tk
-from customtkinter import * 
+from customtkinter import *
 import app.utils.generic as utl
 import app.views.login.modules.frame_logo as mdl
 import app.views.login.modules.frame_form_login as flogin
